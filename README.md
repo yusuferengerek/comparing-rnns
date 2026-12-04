@@ -14,7 +14,7 @@ Bu proje, Hepsiburada yorumlarını sınıflandırmak için üç RNN mimarisini 
 
 Veri dosyası [dataset/hepsiburada.csv](dataset/hepsiburada.csv) konumundadır ve `Rating` ile `Review` sütunlarını içerir. `Rating` değerleri ikili sınıflandırma etiketleri olan `0` ve `1` değerleridir.
 
-Notebook'lar önce çalışma dizininin üst klasörlerinde `dataset/hepsiburada.csv` dosyasını arar. Dosya bulunamazsa Colab Drive'ı `/content/MyDrive` konumuna bağlar; bilinen kök konumları kontrol eder ve gerekirse Drive içinde `hepsiburada.csv` dosyasını alt klasörlerde arar. Dosya tekil olmayan sayıda bulunursa yanlış veriyle devam etmek yerine hata verir.
+Notebook'lar önce çalışma dizininin üst klasörlerinde `dataset/hepsiburada.csv` dosyasını arar. Dosya bulunamazsa Colab Drive'ı `/content/drive` konumuna bağlar ve Drive'ım klasörünü `/content/drive/MyDrive` olarak kullanır; bilinen kök konumları kontrol eder ve gerekirse Drive içinde `hepsiburada.csv` dosyasını alt klasörlerde arar. Dosya tekil olmayan sayıda bulunursa yanlış veriyle devam etmek yerine hata verir.
 
 ## Ortak eğitim ayarları
 
@@ -37,6 +37,6 @@ Veri kümesindeki sınıflar dengesiz olduğundan doğruluğu tek başına yorum
 
 1. TensorFlow, NumPy ve Pandas'ın kurulu olduğu bir Python veya Colab ortamı açın. C-BOW, Skip-gram ve FastText notebook'ları Gensim kullanır; bu notebook'larda kurulum hücresi bulunur.
 2. İlgili notebook'u açıp hücreleri yukarıdan aşağıya sırayla çalıştırın.
-3. Son değerlendirme hücresi test kaybını, doğruluğu ve karışıklık matrisini gösterir; sonuçları Drive'da `MyDrive/results/<mimari>/<embedding>.csv` yoluna ekler. Her çalıştırma yeni satır olarak kaydedilir; önceki denemeler korunur.
+3. Son değerlendirme hücresi test kaybını, doğruluğu ve karışıklık matrisini gösterir; sonuçları Drive'da `/content/drive/MyDrive/results/<mimari>/<embedding>.csv` yoluna ekler. Her çalıştırma yeni satır olarak kaydedilir; önceki denemeler korunur.
 
 Kombinasyonları adil karşılaştırmak için notebook'lardaki ortak veri bölmesini, eğitim ayarlarını ve değerlendirme ölçütlerini değiştirmeden kullanın.
