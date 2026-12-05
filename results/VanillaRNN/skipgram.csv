@@ -1,0 +1,2 @@
+﻿run_timestamp,architecture,embedding,test_samples,test_loss,test_accuracy,confusion_matrix,epochs,batch_size,embedding_size,max_tokens,seed
+2026-12-05T22:36:39+00:00,VanillaRNN,Skip-gram,48700,0.13067270815372467,0.9532032608985901,"[[1082, 1627], [652, 45339]]",10,64,50,59,42

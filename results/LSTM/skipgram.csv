@@ -1,0 +1,2 @@
+﻿run_timestamp,architecture,embedding,test_samples,test_loss,test_accuracy,confusion_matrix,epochs,batch_size,embedding_size,max_tokens,seed
+2026-12-05T21:39:04+00:00,LSTM,Skip-gram,48700,0.0922844335436821,0.9676386117935181,"[[1677, 1032], [544, 45447]]",10,64,50,59,42

@@ -1,0 +1,2 @@
+﻿run_timestamp,architecture,embedding,test_samples,test_loss,test_accuracy,confusion_matrix,epochs,batch_size,embedding_size,max_tokens,seed
+2026-12-05T21:54:38+00:00,VanillaRNN,C-BOW,48700,0.12902575731277466,0.9531006217002869,"[[1049, 1660], [624, 45367]]",10,64,50,59,42

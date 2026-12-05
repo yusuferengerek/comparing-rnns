@@ -1,0 +1,2 @@
+﻿run_timestamp,architecture,embedding,test_samples,test_loss,test_accuracy,confusion_matrix,epochs,batch_size,embedding_size,max_tokens,seed
+2026-12-05T22:13:41+00:00,VanillaRNN,FastText,48700,0.12491756677627563,0.9513962864875793,"[[1455, 1254], [1113, 44878]]",10,64,50,59,42

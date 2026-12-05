@@ -1,0 +1,2 @@
+﻿run_timestamp,architecture,embedding,test_samples,test_loss,test_accuracy,confusion_matrix,epochs,batch_size,embedding_size,max_tokens,seed
+2026-12-05T18:43:33+00:00,GRU,FastText,48700,0.10257931053638458,0.9628337025642395,"[[1616, 1093], [717, 45274]]",10,64,50,59,42
